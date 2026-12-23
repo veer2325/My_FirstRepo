@@ -1,0 +1,7 @@
+uname -a
+Description: Displays complete system information, including the kernel name,
+hostname, kernel version, and system architecture.
+
+uptime
+Description: Displays how long the system has been running, the number of
+logged-in users, and the system load averages.
